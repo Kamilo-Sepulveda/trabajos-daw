@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="stylesheet" href="CSS/style.css">
+<title>UltraPower</title>
+</head>
+<body>
+  
+
+  <!-- Esto se hace para que se cree el botón cerrar 
+   y los links a los siguientes archivos, productos, link, link -->
+     <div class="Sidebar" id="mySidebar">
+  <button class="btn_cerrar" onclick = "cerrar_SB()">Cerrar &times;</button>
+ <ul>      
+  <li> <a href="Productos.html" class="btn_sidebar">Productos</a> </li>    
+  <li> <a href="Contacto.html" class="btn_sidebar">Contáctanos</a> </li>
+  <li> <a href="Sobre nosotros.html" class="btn_sidebar">Acerca de</a> </li>
+  </ul>
+</div>
+
+
+<div id="main">
+
+<!-- Se crea el botón para poder abrir la barra lateral -->
+<div class="contorno">
+  <button id="openNav" class="btn_abrir" onclick="abrir_SB()">&#9776;</button>
+  <div class="container">
+    <h1>UltraPower</h1>
+  </div>
+</div>
+  </div>
+
+
+  <!-- Se ingresan los productos más vendidos (los que tenemos disponible xd) -->
+   <h3>Más vendido</h3>
+
+
+<!-- Si es que se venden más marcas aparte de la score se ingresan acá -->
+    <p>Marcas</p>
+    
+
+ <script src="JS/App.js"></script>
+</body>
+</html>
